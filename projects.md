@@ -21,6 +21,21 @@ permalink: /projects/
     <a href="https://danahagist.github.io/risk-regime-data/" target="_blank" class="btn project-link">View full dashboard &rarr;</a>
   </div>
 
+  <div class="project-card">
+    <h3 class="project-title">Glenwood Grove Early Learning</h3>
+    <p class="project-desc">Marketing site for a small in-home infant and preschool program, now closed. Five hand-written pages with a shared design system, a pricing and calendar page with an FAQ accordion, and no build step. This is an archived copy with contact details, bios, and the inquiry form removed.</p>
+    <div class="project-tags">
+      <span class="cv-tag">HTML</span>
+      <span class="cv-tag">CSS</span>
+      <span class="cv-tag">Vanilla JS</span>
+      <span class="cv-tag">Cloudflare Workers</span>
+    </div>
+    <div class="project-embed">
+      <iframe src="{{ '/glenwoodgrove/' | relative_url }}" title="Glenwood Grove Early Learning (archived site)" loading="lazy"></iframe>
+    </div>
+    <a href="{{ '/glenwoodgrove/' | relative_url }}" target="_blank" class="btn project-link">View archived site &rarr;</a>
+  </div>
+
 </div>
 
 <!-- To add more projects, copy a project-card block above and fill in your details -->
